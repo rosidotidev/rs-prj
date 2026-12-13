@@ -1,0 +1,19 @@
+{
+  "name": "rs-prj-skills",
+  "version": "0.1.0",
+  "description": "Two generic agent skills: rs-prj-backlog (activity backlog in Excel) and rs-prj-plan (sprint plan from the backlog).",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "rs-prj-skills": "bin/install.mjs"
+  },
+  "files": [
+    "bin",
+    "rs-skills",
+    "LICENSE",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}

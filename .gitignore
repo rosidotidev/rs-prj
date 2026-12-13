@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+*.tgz
+npm-debug.log*
+
+# Claude Code (local settings)
+.claude/
+
+# Build temp files
+assets/_*.html
+
+# Excel: lock files and automatic backups
+~$*.xlsx
+*.backup-*.xlsx
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets / logs
+.env
+.env.*
+*.log

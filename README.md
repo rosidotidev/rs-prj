@@ -95,10 +95,10 @@ Requirements: **Python 3 with `openpyxl`** for the skills (`pip install openpyxl
 
 ### Method 1: installer
 
-Run it in the root of the project that should get the skills (replace `<owner>/<repo>`):
+Run it in the root of the project that should get the skills:
 
 ```
-npx github:<owner>/<repo>
+npx github:rosidotidev/rs-prj
 ```
 
 Options (from a local clone: `node bin/install.mjs --dest <project> ...`):
